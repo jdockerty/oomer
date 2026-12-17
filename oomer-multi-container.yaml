@@ -21,7 +21,7 @@ spec:
         app: oomer
     spec:
       containers:
-      - image: ghcr.io/jdockerty/oomer:0.0.2
+      - image: ghcr.io/jdockerty/oomer:0.0.3
         name: oomer-128-128
         terminationMessagePath: "/tmp/oomed-pod.log"
         resources:
@@ -31,7 +31,7 @@ spec:
           limits:
             cpu: '100m'
             memory: '128Mi'
-      - image: ghcr.io/jdockerty/oomer:0.0.2
+      - image: ghcr.io/jdockerty/oomer:0.0.3
         name: oomer-50-50
         terminationMessagePath: "/tmp/oomed-pod.log"
         resources:
@@ -41,7 +41,7 @@ spec:
           limits:
             cpu: '100m'
             memory: '50Mi'
-      - image: ghcr.io/jdockerty/oomer:0.0.2
+      - image: ghcr.io/jdockerty/oomer:0.0.3
         name: oomer-100-100
         terminationMessagePath: "/tmp/oomed-pod.log"
         resources:
@@ -51,7 +51,7 @@ spec:
           limits:
             cpu: '100m'
             memory: '100Mi'
-      - image: ghcr.io/jdockerty/oomer:0.0.2
+      - image: ghcr.io/jdockerty/oomer:0.0.3
         name: oomer-50-100
         terminationMessagePath: "/tmp/oomed-pod.log"
         resources:
@@ -61,7 +61,7 @@ spec:
           limits:
             cpu: '100m'
             memory: '100Mi'
-      - image: ghcr.io/jdockerty/oomer:0.0.2
+      - image: ghcr.io/jdockerty/oomer:0.0.3
         name: oomer-200-200
         terminationMessagePath: "/tmp/oomed-pod.log"
         resources:
@@ -71,7 +71,7 @@ spec:
           limits:
             cpu: '100m'
             memory: '200Mi'
-      - image: ghcr.io/jdockerty/oomer:0.0.2
+      - image: ghcr.io/jdockerty/oomer:0.0.3
         name: oomer-100-200
         terminationMessagePath: "/tmp/oomed-pod.log"
         resources:
